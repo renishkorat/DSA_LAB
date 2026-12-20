@@ -38,8 +38,15 @@ void mergeSort(int a[], int l, int r)
 
 int main()
 {
-    int a[] = {5, 2, 8, 1, 3};
-    int n = 5;
+    int n,i,a[100];
+
+      printf("Enter array size: ");
+    scanf("%d",&n);
+
+    printf("Enter elememt: ");
+    for(i=0;i<n;i++){
+        scanf("%d",&a[i]);
+    }
 
     mergeSort(a, 0, n - 1);
 

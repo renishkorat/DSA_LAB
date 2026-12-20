@@ -2,8 +2,17 @@
 
 int main()
 {
-    int a[5] = {64, 25, 12, 22, 11};
-    int i, j, min, temp;
+    // int a[5] = {64, 25, 12, 22, 11};
+
+    int a[100],n, i, j, min, temp;
+
+    printf("Enter array size: ");
+    scanf("%d",&n);
+
+    printf("Enter elememt: ");
+    for(i=0;i<n;i++){
+        scanf("%d",&a[i]);
+    }
 
     for(i = 0; i < 4; i++)
     {

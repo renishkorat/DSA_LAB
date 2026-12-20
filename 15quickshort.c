@@ -32,15 +32,21 @@ void quickSort(int arr[], int low, int high) {
 }
 
 int main() {
-    int arr[] = {2,4,3,1,5};
-    int n = sizeof(arr) / sizeof(arr[0]);
+    int a[100], i, n;
 
-    quickSort(arr, 0, n - 1);
+    printf("Enter array size: ");
+    scanf("%d", &n);
+
+    printf("Enter elements: ");
+    for (i = 0; i < n; i++) {
+        scanf("%d", &a[i]);
+    }
+
+    quickSort(a, 0, n - 1);
 
     printf("Sorted array: ");
-
-    for (int i = 0; i < n; i++) {
-        printf("%d ", arr[i]);
+    for (i = 0; i < n; i++) {
+        printf("%d ", a[i]);
     }
 
     return 0;
