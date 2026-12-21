@@ -14,10 +14,10 @@ int main()
         scanf("%d",&a[i]);
     }
 
-    for (i = 1; i < 5; i++)
+    for (i = 1; i < n; i++)
     {
         key = a[i];
-        j = i - 1;
+        j = i - 1;      
 
         while (j >= 0 && a[j] > key)
         {
@@ -30,7 +30,7 @@ int main()
 
     printf("Sorted Array: ");
 
-    for (i = 0; i < 5; i++)
+    for (i = 0; i < n; i++)
     {
         printf("%d ", a[i]);
     }

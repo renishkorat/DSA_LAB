@@ -14,11 +14,11 @@ int main()
         scanf("%d",&a[i]);
     }
 
-    for(i = 0; i < 4; i++)
+    for(i = 0; i < n; i++)
     {
         min = i;
 
-        for(j = i + 1; j < 5; j++)
+        for(j = i + 1; j < n; j++)
         {
             if(a[j] < a[min])
             {
@@ -33,7 +33,7 @@ int main()
 
     printf("Sorted Array: ");
 
-    for(i = 0; i < 5; i++)
+    for(i = 0; i < n; i++)
     {
         printf("%d ", a[i]);
     }
