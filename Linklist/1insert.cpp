@@ -34,5 +34,7 @@ int main() {
         temp = temp->next;
     }
 
+    cout<<"NULL";
+
     return 0;
 }
